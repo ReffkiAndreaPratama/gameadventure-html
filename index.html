@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
+  <title>Top Down Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hud">
+  <span id="level">Level: 1</span>
+  <span id="hp">HP: 100</span>
+  <span id="lives">Lives: 3</span>
+  <span id="score">Score: 0</span>
+
+  <div id="progress">
+    <div id="progressBar"></div>
+  </div>
+</div>
+
+<canvas id="game" width="360" height="240"></canvas>
+
+<!-- MOBILE CONTROLS -->
+<div id="controls">
+  <div class="pad">
+    <button data-dir="up">▲</button>
+    <div>
+      <button data-dir="left">◀</button>
+      <button data-dir="down">▼</button>
+      <button data-dir="right">▶</button>
+    </div>
+  </div>
+  <button id="attack">⚔</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

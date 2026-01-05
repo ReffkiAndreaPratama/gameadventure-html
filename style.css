@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  touch-action: none;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  font-family: system-ui, sans-serif;
+  color: #e5e7eb;
+  text-align: center;
+}
+
+/* HUD */
+#hud {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  background: rgba(15,23,42,0.85);
+  backdrop-filter: blur(6px);
+  font-size: 0.85rem;
+  justify-content: center;
+}
+
+#hud span {
+  background: rgba(255,255,255,0.05);
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+#progress {
+  width: 120px;
+  height: 6px;
+  background: #1e293b;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  background: linear-gradient(90deg,#22c55e,#4ade80);
+}
+
+/* CANVAS */
+canvas {
+  display: block;
+  margin: 8px auto;
+  border-radius: 16px;
+  border: 2px solid #22c55e;
+  background: #020617;
+}
+
+/* MOBILE CONTROLS */
+#controls {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.pad button,
+#attack {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  font-size: 18px;
+}
+
+.pad {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pad div {
+  display: flex;
+  gap: 6px;
+}
